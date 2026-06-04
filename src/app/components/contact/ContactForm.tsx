@@ -2,11 +2,11 @@
 import { useScrollAnimation } from "@/app/hooks/useScrollAnimation";
 import { ContactService, FormValues } from "@/app/service/contact.service";
 import { Form, Formik } from "formik";
+import * as Yup from "yup";
 import { useContext, useState } from "react";
 import { BeatLoader } from "react-spinners";
 import { toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import * as Yup from "yup";
 import { MyTextArea } from "./MyTextArea";
 import { MyTextInput } from "./MyTextInput";
 import {LanguageContext} from "@/context/LanguageContext";

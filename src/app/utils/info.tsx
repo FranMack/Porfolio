@@ -44,9 +44,9 @@ export const infoAboutMe = {
   p2English:
     "My path in programming began as a self-taught person, which led me to take a coding bootcamp focused on the PEARN technology stack, in order to accelerate my learning. After finishing the bootcamp, I worked as an assistant there, supporting future students and reinforcing my knowledge.",
   p3Spanish:
-    "Desde entonces, he trabajado de manera independiente, desarrollando proyectos y ampliando mi experiencia en la industria tecnológica. Actualmente, busco unirme a un equipo donde pueda seguir creciendo profesionalmente y aportar mis habilidades en el desarrollo de soluciones innovadoras.",
+    "Desde entonces, he seguido creciendo profesionalmente, sumando experiencia en distintos proyectos y equipos, siempre con foco en el aprendizaje continuo y la construcción de soluciones con impacto real.",
   p3English:
-    "Since then, I have worked independently, developing projects and expanding my experience in the technology industry. Currently, I am looking to join a team where I can continue to grow professionally and contribute my skills in the development of innovative solutions.",
+    "Since then, I have kept growing steadily, gaining experience across different projects and teams, always focused on continuous learning and building solutions with real impact.",
 };
 
 export const projectsInfo: ProjectInfo[] = [

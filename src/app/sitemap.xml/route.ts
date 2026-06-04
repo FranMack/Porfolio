@@ -1,7 +1,8 @@
+import { envs } from "@/config/envs";
 import { NextResponse } from "next/server";
 
 export async function GET() {
-  const baseUrl = "https://francisco-mackinnon.vercel.app";
+  const baseUrl = `${envs.DOMAIN}`;
   const urls = ["", "about", "projects", "contact"]; // tus páginas reales
 
   const content = `<?xml version="1.0" encoding="UTF-8"?>

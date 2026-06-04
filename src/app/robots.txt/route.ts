@@ -5,7 +5,7 @@ export async function GET() {
 User-agent: *
 Allow: /
 
-Sitemap: https://francisco-mackinnon.vercel.app/sitemap.xml
+Sitemap: {envs.DOMAIN}/sitemap.xml
   `.trim();
 
   return new NextResponse(content, {
